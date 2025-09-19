@@ -15,7 +15,7 @@ public class CandidateService {
 
 	public CandidateService(CandidateRepository candidateRepository) {
 		this.candidateRepository = candidateRepository;
-	}
+	} 
 	
 	public Candidate addCandidate(Candidate candidate) {
 		return candidateRepository.save(candidate);
